@@ -1,4 +1,4 @@
-
+﻿
 <div align="center">
   <h1>Flask Dash Interactive Dashboard</h1>
   <p>
@@ -37,7 +37,7 @@ This repository contains a comprehensive project focused on data preparation, ex
 ### How to Run:
 1) Clone the repository:
    ```sh
-   git clone https://github.com/m-shamim09/Flask-Interactive-Dashboard
+   git clone https://github.com/taha-codes09/Flask-Interactive-Dashboard
    ```
 3) Navigate to the Dashboard folder:
    ```sh
